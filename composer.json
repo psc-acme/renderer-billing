@@ -1,0 +1,43 @@
+{
+    "name": "psc-acme/renderer-billing",
+    "description": "Package renderer-billing for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\RendererBilling\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "nette/utils": "^4.0",
+        "psr/container": "^2.0",
+        "psr/event-dispatcher": "^1.0",
+        "psr/log": "^3.0",
+        "guzzlehttp/psr7": "^2.0",
+        "symfony/symfony": "^6.3",
+        "psc-acme/core-billing": "^1.0",
+        "psc-acme/connector-billing": "^1.0"
+    },
+    "require-dev": {
+        "vimeo/psalm": "^5.0",
+        "infection/infection": "^0.27"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
